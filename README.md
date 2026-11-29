@@ -2,10 +2,16 @@
 
 Remote JavaScript, TypeScript, React and Node.js jobs, updated daily.
 
-Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-11-28
+Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-11-29
 
 | Company | Role | Where | Salary | Posted | Link |
 |---|---|---|---|---|---|
+| LastPass | Senior Frontend Engineer | Hungary | — | 2026-11-28 | [Apply](https://jsgurujobs.com/jobs/784?utm_source=github) |
+| ShareGate | Senior Frontend Developer (React) | Canada | $125 000 to $160 000 | 2026-11-28 | [Apply](https://jsgurujobs.com/jobs/783?utm_source=github) |
+| LumiMeds | Frontend Engineer (Next.js & React, AI-Native) | LATAM | — | 2026-11-28 | [Apply](https://jsgurujobs.com/jobs/782?utm_source=github) |
+| Newsweek | Frontend Software Engineer | United Kingdom | — | 2026-11-28 | [Apply](https://jsgurujobs.com/jobs/781?utm_source=github) |
+| Dash0 | Senior Full-Stack Engineer, Growth (React, TypeScript, Go/Java) | Europe | — | 2026-11-28 | [Apply](https://jsgurujobs.com/jobs/780?utm_source=github) |
+| TeamSnap | Senior Frontend Engineer | United States | $150,000 | 2026-11-28 | [Apply](https://jsgurujobs.com/jobs/779?utm_source=github) |
 | Hopsule | Frontend Engineer | Remote (Global) | — | 2026-11-24 | [Apply](https://jsgurujobs.com/jobs/778?utm_source=github) |
 | Affirm | Staff Software Engineer, Frontend (Decisions Orchestration) | United States | $230,000 - $290,000 | 2026-11-23 | [Apply](https://jsgurujobs.com/jobs/777?utm_source=github) |
 | ClickHouse | Sr. Frontend Software Engineer - Growth | Europe, US | $185K – $230K | 2026-11-23 | [Apply](https://jsgurujobs.com/jobs/776?utm_source=github) |
@@ -89,7 +95,6 @@ Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgur
 | Lexaru GmbH | Senior Full Stack Software Engineer (w/m/d) (GovTech & AI) | Germany, Austria | €4,061 gross per month minimum for employment in Austria (IT-KV 2026), with higher pay based on experience and expertise | 2026-10-30 | [Apply](https://jsgurujobs.com/jobs/685?utm_source=github) |
 | MEDvidi | Senior Backend (NodeJS) Engineer | Europe | — | 2026-10-30 | [Apply](https://jsgurujobs.com/jobs/684?utm_source=github) |
 | InnoCraft (trading as Matomo) | Full Stack Product Engineer | Bangalore, Delhi, India | — | 2026-10-30 | [Apply](https://jsgurujobs.com/jobs/683?utm_source=github) |
-| Anomalo | Senior/Staff Full Stack Software Engineer, Frontend Leaning | United States | $170K – $220K | 2026-10-29 | [Apply](https://jsgurujobs.com/jobs/682?utm_source=github) |
 
 ## Hiring JavaScript developers?
 
