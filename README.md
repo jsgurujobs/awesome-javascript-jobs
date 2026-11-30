@@ -2,10 +2,11 @@
 
 Remote JavaScript, TypeScript, React and Node.js jobs, updated daily.
 
-Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-11-29
+Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-11-30
 
 | Company | Role | Where | Salary | Posted | Link |
 |---|---|---|---|---|---|
+| Cal.com | Full-Stack Engineer | Remote | $132k-$150k + Equity | 2026-11-30 | [Apply](https://jsgurujobs.com/jobs/785?utm_source=github) |
 | LastPass | Senior Frontend Engineer | Hungary | — | 2026-11-28 | [Apply](https://jsgurujobs.com/jobs/784?utm_source=github) |
 | ShareGate | Senior Frontend Developer (React) | Canada | $125 000 to $160 000 | 2026-11-28 | [Apply](https://jsgurujobs.com/jobs/783?utm_source=github) |
 | LumiMeds | Frontend Engineer (Next.js & React, AI-Native) | LATAM | — | 2026-11-28 | [Apply](https://jsgurujobs.com/jobs/782?utm_source=github) |
@@ -91,10 +92,6 @@ Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgur
 | Air Labs Inc. | Senior Software Engineer - Distributed Systems & File Sync | New York, United States | $280,000 – $310,000 per year | 2026-11-01 | [Apply](https://jsgurujobs.com/jobs/691?utm_source=github) |
 | 1406 Consulting | HubSpot Solutions Developer | USA | $90,000 to $110,000 annually | 2026-11-01 | [Apply](https://jsgurujobs.com/jobs/690?utm_source=github) |
 | Patrianna | AI Full Stack Engineer | Poland, Bulgaria, Georgia, Romania | — | 2026-10-31 | [Apply](https://jsgurujobs.com/jobs/689?utm_source=github) |
-| MOOVX | Backend Developer | LATAM | — | 2026-10-30 | [Apply](https://jsgurujobs.com/jobs/688?utm_source=github) |
-| Lexaru GmbH | Senior Full Stack Software Engineer (w/m/d) (GovTech & AI) | Germany, Austria | €4,061 gross per month minimum for employment in Austria (IT-KV 2026), with higher pay based on experience and expertise | 2026-10-30 | [Apply](https://jsgurujobs.com/jobs/685?utm_source=github) |
-| MEDvidi | Senior Backend (NodeJS) Engineer | Europe | — | 2026-10-30 | [Apply](https://jsgurujobs.com/jobs/684?utm_source=github) |
-| InnoCraft (trading as Matomo) | Full Stack Product Engineer | Bangalore, Delhi, India | — | 2026-10-30 | [Apply](https://jsgurujobs.com/jobs/683?utm_source=github) |
 
 ## Hiring JavaScript developers?
 
