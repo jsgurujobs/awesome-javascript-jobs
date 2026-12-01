@@ -2,7 +2,7 @@
 
 Remote JavaScript, TypeScript, React and Node.js jobs, updated daily.
 
-Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-11-30
+Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-01
 
 | Company | Role | Where | Salary | Posted | Link |
 |---|---|---|---|---|---|
@@ -91,7 +91,6 @@ Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgur
 | Centre for Effective Altruism | Software Engineer | Remote - Global | $134,900 – $166,725 | 2026-11-01 | [Apply](https://jsgurujobs.com/jobs/692?utm_source=github) |
 | Air Labs Inc. | Senior Software Engineer - Distributed Systems & File Sync | New York, United States | $280,000 – $310,000 per year | 2026-11-01 | [Apply](https://jsgurujobs.com/jobs/691?utm_source=github) |
 | 1406 Consulting | HubSpot Solutions Developer | USA | $90,000 to $110,000 annually | 2026-11-01 | [Apply](https://jsgurujobs.com/jobs/690?utm_source=github) |
-| Patrianna | AI Full Stack Engineer | Poland, Bulgaria, Georgia, Romania | — | 2026-10-31 | [Apply](https://jsgurujobs.com/jobs/689?utm_source=github) |
 
 ## Hiring JavaScript developers?
 
