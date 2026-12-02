@@ -2,7 +2,7 @@
 
 Remote JavaScript, TypeScript, React and Node.js jobs, updated daily.
 
-Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-01
+Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-02
 
 | Company | Role | Where | Salary | Posted | Link |
 |---|---|---|---|---|---|
@@ -76,21 +76,6 @@ Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgur
 | Webigo AI | Full-Stack Engineer (Next.js & TypeScript) | Germany | $130,000 - $165,000 + Equity | 2026-11-02 | [Apply](https://jsgurujobs.com/jobs/708?utm_source=github) |
 | Axra | Senior Frontend Engineer | United States, Canada, UK | £75,000 – £95,000 | 2026-11-02 | [Apply](https://jsgurujobs.com/jobs/707?utm_source=github) |
 | SIFTP Technologies | Senior Full-Stack Engineer (Next.js, TypeScript & Cloud) | Worldwide | $70,000 - $110,000 / year | 2026-11-02 | [Apply](https://jsgurujobs.com/jobs/706?utm_source=github) |
-| Surgo Health | Full-Stack Engineer | Istanbul, Türkiye | — | 2026-11-01 | [Apply](https://jsgurujobs.com/jobs/705?utm_source=github) |
-| Modus | Full Stack Software Engineer (AWS, Python, TypeScript) | Brazil | — | 2026-11-01 | [Apply](https://jsgurujobs.com/jobs/704?utm_source=github) |
-| Dscout | Senior Forward Deployed Engineer (Full-Stack) | United States | $250-400K OTE + Equity | 2026-11-01 | [Apply](https://jsgurujobs.com/jobs/703?utm_source=github) |
-| Appfire | Fullstack Developer (Java & React) | Poland | — | 2026-11-01 | [Apply](https://jsgurujobs.com/jobs/702?utm_source=github) |
-| Convr | Forward Deployed Software Engineer | United States | — | 2026-11-01 | [Apply](https://jsgurujobs.com/jobs/701?utm_source=github) |
-| Pack.com | Sr. React Native Engineer | United Kingdom, Poland | — | 2026-11-01 | [Apply](https://jsgurujobs.com/jobs/700?utm_source=github) |
-| Diagrid | Fullstack Software Engineer | Remote India; Remote Bangalore | — | 2026-11-01 | [Apply](https://jsgurujobs.com/jobs/699?utm_source=github) |
-| Houzz | Senior Full Stack Software Engineer - Payments | Israel | — | 2026-11-01 | [Apply](https://jsgurujobs.com/jobs/698?utm_source=github) |
-| Bask Health | Forward-Deployed Engineer | United States | — | 2026-11-01 | [Apply](https://jsgurujobs.com/jobs/697?utm_source=github) |
-| Owl Labs | Senior Full Stack Engineer — Cloud Infrastructure & IoT | United States | $160,000 - $180,000 USD | 2026-11-01 | [Apply](https://jsgurujobs.com/jobs/696?utm_source=github) |
-| CVS Health | Senior Software Engineer | United States | $92,700.00 - $185,400.00 | 2026-11-01 | [Apply](https://jsgurujobs.com/jobs/694?utm_source=github) |
-| Trase Systems | Senior/Staff Full Stack Software Engineer | United States | $180,000-240,000 | 2026-11-01 | [Apply](https://jsgurujobs.com/jobs/693?utm_source=github) |
-| Centre for Effective Altruism | Software Engineer | Remote - Global | $134,900 – $166,725 | 2026-11-01 | [Apply](https://jsgurujobs.com/jobs/692?utm_source=github) |
-| Air Labs Inc. | Senior Software Engineer - Distributed Systems & File Sync | New York, United States | $280,000 – $310,000 per year | 2026-11-01 | [Apply](https://jsgurujobs.com/jobs/691?utm_source=github) |
-| 1406 Consulting | HubSpot Solutions Developer | USA | $90,000 to $110,000 annually | 2026-11-01 | [Apply](https://jsgurujobs.com/jobs/690?utm_source=github) |
 
 ## Hiring JavaScript developers?
 
