@@ -2,7 +2,7 @@
 
 Remote JavaScript, TypeScript, React and Node.js jobs, updated daily.
 
-Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-02
+Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-03
 
 | Company | Role | Where | Salary | Posted | Link |
 |---|---|---|---|---|---|
@@ -72,10 +72,6 @@ Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgur
 | AlmavivA de Belgique | Full Stack Developer (Java/Angular) | Brussels, Belgium | — | 2026-11-04 | [Apply](https://jsgurujobs.com/jobs/712?utm_source=github) |
 | Nexer | Frontend Developer (React) | Czechia, Slovakia, Hungary | — | 2026-11-04 | [Apply](https://jsgurujobs.com/jobs/711?utm_source=github) |
 | Pigment | Engineering Manager - Frontend (UK) | London | £90,000 - £140,000 a year | 2026-11-04 | [Apply](https://jsgurujobs.com/jobs/710?utm_source=github) |
-| Fluence International, Inc. | Full-Stack Developer | Worldwide | $3.5k–$5k/month | 2026-11-03 | [Apply](https://jsgurujobs.com/jobs/709?utm_source=github) |
-| Webigo AI | Full-Stack Engineer (Next.js & TypeScript) | Germany | $130,000 - $165,000 + Equity | 2026-11-02 | [Apply](https://jsgurujobs.com/jobs/708?utm_source=github) |
-| Axra | Senior Frontend Engineer | United States, Canada, UK | £75,000 – £95,000 | 2026-11-02 | [Apply](https://jsgurujobs.com/jobs/707?utm_source=github) |
-| SIFTP Technologies | Senior Full-Stack Engineer (Next.js, TypeScript & Cloud) | Worldwide | $70,000 - $110,000 / year | 2026-11-02 | [Apply](https://jsgurujobs.com/jobs/706?utm_source=github) |
 
 ## Hiring JavaScript developers?
 
