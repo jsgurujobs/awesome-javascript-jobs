@@ -2,7 +2,7 @@
 
 Remote JavaScript, TypeScript, React and Node.js jobs, updated daily.
 
-Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-04
+Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-05
 
 | Company | Role | Where | Salary | Posted | Link |
 |---|---|---|---|---|---|
@@ -69,9 +69,6 @@ Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgur
 | Terrific | Senior Full Stack Developer – Frontend Oriented | Argentina, Mexico, Brazil, Colombia, Nicaragua, Chile | USD 2,000–3,000 per month | 2026-11-07 | [Apply](https://jsgurujobs.com/jobs/715?utm_source=github) |
 | Atomic Vest | Software Engineer, Front End | Canada, USA, LATAM, Europe | — | 2026-11-05 | [Apply](https://jsgurujobs.com/jobs/714?utm_source=github) |
 | 3Y Health | Full Stack AI Engineer | Argentina | — | 2026-11-05 | [Apply](https://jsgurujobs.com/jobs/713?utm_source=github) |
-| AlmavivA de Belgique | Full Stack Developer (Java/Angular) | Brussels, Belgium | — | 2026-11-04 | [Apply](https://jsgurujobs.com/jobs/712?utm_source=github) |
-| Nexer | Frontend Developer (React) | Czechia, Slovakia, Hungary | — | 2026-11-04 | [Apply](https://jsgurujobs.com/jobs/711?utm_source=github) |
-| Pigment | Engineering Manager - Frontend (UK) | London | £90,000 - £140,000 a year | 2026-11-04 | [Apply](https://jsgurujobs.com/jobs/710?utm_source=github) |
 
 ## Hiring JavaScript developers?
 
