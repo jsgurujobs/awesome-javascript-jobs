@@ -2,10 +2,12 @@
 
 Remote JavaScript, TypeScript, React and Node.js jobs, updated daily.
 
-Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-05
+Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-06
 
 | Company | Role | Where | Salary | Posted | Link |
 |---|---|---|---|---|---|
+| Fingerprint | TypeScript Engineer, JS Agent | Remote | $130,000 – $180,000 | 2026-12-05 | [Apply](https://jsgurujobs.com/jobs/787?utm_source=github) |
+| onepin | Fullstack TypeScript Developer | Remote (worldwide) | EUR 2,000–2,500 per month | 2026-12-05 | [Apply](https://jsgurujobs.com/jobs/786?utm_source=github) |
 | Cal.com | Full-Stack Engineer | Remote | $132k-$150k + Equity | 2026-11-30 | [Apply](https://jsgurujobs.com/jobs/785?utm_source=github) |
 | LastPass | Senior Frontend Engineer | Hungary | — | 2026-11-28 | [Apply](https://jsgurujobs.com/jobs/784?utm_source=github) |
 | ShareGate | Senior Frontend Developer (React) | Canada | $125 000 to $160 000 | 2026-11-28 | [Apply](https://jsgurujobs.com/jobs/783?utm_source=github) |
@@ -67,8 +69,6 @@ Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgur
 | Mercury | Senior Software Engineer - Design Systems | Canada, United States | $200,700 - $250,900 | 2026-11-07 | [Apply](https://jsgurujobs.com/jobs/717?utm_source=github) |
 | Weedmaps | Senior Software Engineer (Remote) | United States | $162,276 - $207,690 | 2026-11-07 | [Apply](https://jsgurujobs.com/jobs/716?utm_source=github) |
 | Terrific | Senior Full Stack Developer – Frontend Oriented | Argentina, Mexico, Brazil, Colombia, Nicaragua, Chile | USD 2,000–3,000 per month | 2026-11-07 | [Apply](https://jsgurujobs.com/jobs/715?utm_source=github) |
-| Atomic Vest | Software Engineer, Front End | Canada, USA, LATAM, Europe | — | 2026-11-05 | [Apply](https://jsgurujobs.com/jobs/714?utm_source=github) |
-| 3Y Health | Full Stack AI Engineer | Argentina | — | 2026-11-05 | [Apply](https://jsgurujobs.com/jobs/713?utm_source=github) |
 
 ## Hiring JavaScript developers?
 
