@@ -2,10 +2,13 @@
 
 Remote JavaScript, TypeScript, React and Node.js jobs, updated daily.
 
-Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-06
+Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-07
 
 | Company | Role | Where | Salary | Posted | Link |
 |---|---|---|---|---|---|
+| Honeydew | Sr Fullstack Engineer - Growth | Remote | — | 2026-12-07 | [Apply](https://jsgurujobs.com/jobs/790?utm_source=github) |
+| Quo | Frontend Engineer | United States, Canada | $170,000 - $200,000 USD | 2026-12-07 | [Apply](https://jsgurujobs.com/jobs/789?utm_source=github) |
+| Honeydew | Sr React Native Mobile Engineer | Remote | — | 2026-12-07 | [Apply](https://jsgurujobs.com/jobs/788?utm_source=github) |
 | Fingerprint | TypeScript Engineer, JS Agent | Remote | $130,000 – $180,000 | 2026-12-05 | [Apply](https://jsgurujobs.com/jobs/787?utm_source=github) |
 | onepin | Fullstack TypeScript Developer | Remote (worldwide) | EUR 2,000–2,500 per month | 2026-12-05 | [Apply](https://jsgurujobs.com/jobs/786?utm_source=github) |
 | Cal.com | Full-Stack Engineer | Remote | $132k-$150k + Equity | 2026-11-30 | [Apply](https://jsgurujobs.com/jobs/785?utm_source=github) |
