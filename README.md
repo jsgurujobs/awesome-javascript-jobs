@@ -2,7 +2,7 @@
 
 Remote JavaScript, TypeScript, React and Node.js jobs, updated daily.
 
-Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-07
+Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-08
 
 | Company | Role | Where | Salary | Posted | Link |
 |---|---|---|---|---|---|
@@ -65,13 +65,6 @@ Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgur
 | Astera Institute | Senior Product Engineer, Discourse Graphs | Remote | $120K – $215K | 2026-11-08 | [Apply](https://jsgurujobs.com/jobs/724?utm_source=github) |
 | Newsela | Full Stack Engineer, Marketing | Remote - Argentina; Brazil; Colombia; Costa Rica; Mexico | — | 2026-11-08 | [Apply](https://jsgurujobs.com/jobs/723?utm_source=github) |
 | Infisical | Senior Full Stack Engineer | United States, United Kingdom, Brazil, Canada, India | — | 2026-11-08 | [Apply](https://jsgurujobs.com/jobs/722?utm_source=github) |
-| Engine | Software Engineer - GTM Engineering | United States | $106,250 - $125,000 USD | 2026-11-07 | [Apply](https://jsgurujobs.com/jobs/721?utm_source=github) |
-| DigiCert | Forward Deployed Engineer | United States | $155,000 - $200,000 USD | 2026-11-07 | [Apply](https://jsgurujobs.com/jobs/720?utm_source=github) |
-| Stanbridge University | Mobile / UI/UX Engineer | Irvine, California, United States | $115,000–$150,000 | 2026-11-07 | [Apply](https://jsgurujobs.com/jobs/719?utm_source=github) |
-| Tebra | Senior Software Engineer | United States - Remote | $170,500 - $181,500 USD | 2026-11-07 | [Apply](https://jsgurujobs.com/jobs/718?utm_source=github) |
-| Mercury | Senior Software Engineer - Design Systems | Canada, United States | $200,700 - $250,900 | 2026-11-07 | [Apply](https://jsgurujobs.com/jobs/717?utm_source=github) |
-| Weedmaps | Senior Software Engineer (Remote) | United States | $162,276 - $207,690 | 2026-11-07 | [Apply](https://jsgurujobs.com/jobs/716?utm_source=github) |
-| Terrific | Senior Full Stack Developer – Frontend Oriented | Argentina, Mexico, Brazil, Colombia, Nicaragua, Chile | USD 2,000–3,000 per month | 2026-11-07 | [Apply](https://jsgurujobs.com/jobs/715?utm_source=github) |
 
 ## Hiring JavaScript developers?
 
