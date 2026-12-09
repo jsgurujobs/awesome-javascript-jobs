@@ -2,7 +2,7 @@
 
 Remote JavaScript, TypeScript, React and Node.js jobs, updated daily.
 
-Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-08
+Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-09
 
 | Company | Role | Where | Salary | Posted | Link |
 |---|---|---|---|---|---|
@@ -60,11 +60,6 @@ Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgur
 | Constructor Labs | Senior Frontend Engineer — Scientific Applications | Germany | — | 2026-11-09 | [Apply](https://jsgurujobs.com/jobs/729?utm_source=github) |
 | Keypup | Software Engineer - Frontend - React | France | — | 2026-11-09 | [Apply](https://jsgurujobs.com/jobs/728?utm_source=github) |
 | Hypori, Inc. | Senior Software Engineer – Frontend-Focused Full-Stack | United States | $180,000 – $195,000 base salary | 2026-11-09 | [Apply](https://jsgurujobs.com/jobs/727?utm_source=github) |
-| Wrapbook | Manager, Engineering - Frontend | United States, Canada | $206K – $283.5K | 2026-11-08 | [Apply](https://jsgurujobs.com/jobs/726?utm_source=github) |
-| Compyl | Software Engineer | United States | $100K – $140K | 2026-11-08 | [Apply](https://jsgurujobs.com/jobs/725?utm_source=github) |
-| Astera Institute | Senior Product Engineer, Discourse Graphs | Remote | $120K – $215K | 2026-11-08 | [Apply](https://jsgurujobs.com/jobs/724?utm_source=github) |
-| Newsela | Full Stack Engineer, Marketing | Remote - Argentina; Brazil; Colombia; Costa Rica; Mexico | — | 2026-11-08 | [Apply](https://jsgurujobs.com/jobs/723?utm_source=github) |
-| Infisical | Senior Full Stack Engineer | United States, United Kingdom, Brazil, Canada, India | — | 2026-11-08 | [Apply](https://jsgurujobs.com/jobs/722?utm_source=github) |
 
 ## Hiring JavaScript developers?
 
