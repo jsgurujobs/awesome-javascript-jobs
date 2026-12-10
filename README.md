@@ -2,10 +2,19 @@
 
 Remote JavaScript, TypeScript, React and Node.js jobs, updated daily.
 
-Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-09
+Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-10
 
 | Company | Role | Where | Salary | Posted | Link |
 |---|---|---|---|---|---|
+| swerl.dev | Frontend Engineer | United States | $100k–$140k per year + equity | 2026-12-09 | [Apply](https://jsgurujobs.com/jobs/801?utm_source=github) |
+| Raya | Senior Backend Engineer, Places | United States | — | 2026-12-09 | [Apply](https://jsgurujobs.com/jobs/800?utm_source=github) |
+| Meister | Senior Product Developer – AI Orchestration (f/m/d) | Europe | — | 2026-12-09 | [Apply](https://jsgurujobs.com/jobs/798?utm_source=github) |
+| Tequipy | Product Engineer | Remote | up to 35,000 PLN net + VAT per month | 2026-12-09 | [Apply](https://jsgurujobs.com/jobs/796?utm_source=github) |
+| Mercer Advisors | Senior Software Engineer | United States | $136,000 - $160,000 USD | 2026-12-09 | [Apply](https://jsgurujobs.com/jobs/795?utm_source=github) |
+| B2Spin | Senior React Native Engineer | Poland | — | 2026-12-09 | [Apply](https://jsgurujobs.com/jobs/794?utm_source=github) |
+| Ammortal | Senior Frontend Engineer | United States | $154,000 - $186,000 | 2026-12-09 | [Apply](https://jsgurujobs.com/jobs/793?utm_source=github) |
+| Ookla | Software Engineer II - Frontend | United States | $115,000 to $150,000 | 2026-12-09 | [Apply](https://jsgurujobs.com/jobs/792?utm_source=github) |
+| Prometheum | Software Engineer 2 (Full Stack) | Remote | $120,000 to $150,000 + stock options | 2026-12-09 | [Apply](https://jsgurujobs.com/jobs/791?utm_source=github) |
 | Honeydew | Sr Fullstack Engineer - Growth | Remote | — | 2026-12-07 | [Apply](https://jsgurujobs.com/jobs/790?utm_source=github) |
 | Quo | Frontend Engineer | United States, Canada | $170,000 - $200,000 USD | 2026-12-07 | [Apply](https://jsgurujobs.com/jobs/789?utm_source=github) |
 | Honeydew | Sr React Native Mobile Engineer | Remote | — | 2026-12-07 | [Apply](https://jsgurujobs.com/jobs/788?utm_source=github) |
@@ -50,16 +59,6 @@ Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgur
 | Fanatico | Senior Frontend Engineer | Remote (Worldwide) | $150K - $200K | 2026-11-14 | [Apply](https://jsgurujobs.com/jobs/740?utm_source=github) |
 | Utility Profit | Full Stack Software Engineer — AI & Automation | United States, Mexico | — | 2026-11-13 | [Apply](https://jsgurujobs.com/jobs/739?utm_source=github) |
 | SewerAI Corporation | Senior/Staff Software Engineer | United States | $160K – $180K | 2026-11-13 | [Apply](https://jsgurujobs.com/jobs/738?utm_source=github) |
-| Wayflyer | Frontend Software Engineer | Europe | — | 2026-11-10 | [Apply](https://jsgurujobs.com/jobs/736?utm_source=github) |
-| Restream | Senior Software Engineer - Frontend - AI Clips Team | Europe | — | 2026-11-10 | [Apply](https://jsgurujobs.com/jobs/735?utm_source=github) |
-| Planet | Senior Software Engineer, Full-stack - D&I Solutions | United States | $160,600 - $200,800 USD | 2026-11-10 | [Apply](https://jsgurujobs.com/jobs/734?utm_source=github) |
-| Natter | Staff+ Software Engineer | Remote | — | 2026-11-10 | [Apply](https://jsgurujobs.com/jobs/733?utm_source=github) |
-| Savvy Wealth | Senior Software Engineer | Latin America; Brazil; Mexico | — | 2026-11-10 | [Apply](https://jsgurujobs.com/jobs/732?utm_source=github) |
-| Databento | Software Engineer (TypeScript/JavaScript) | United States | $130,000–$215,000 | 2026-11-09 | [Apply](https://jsgurujobs.com/jobs/731?utm_source=github) |
-| Monks | Senior Frontend Engineer | Colombia | — | 2026-11-09 | [Apply](https://jsgurujobs.com/jobs/730?utm_source=github) |
-| Constructor Labs | Senior Frontend Engineer — Scientific Applications | Germany | — | 2026-11-09 | [Apply](https://jsgurujobs.com/jobs/729?utm_source=github) |
-| Keypup | Software Engineer - Frontend - React | France | — | 2026-11-09 | [Apply](https://jsgurujobs.com/jobs/728?utm_source=github) |
-| Hypori, Inc. | Senior Software Engineer – Frontend-Focused Full-Stack | United States | $180,000 – $195,000 base salary | 2026-11-09 | [Apply](https://jsgurujobs.com/jobs/727?utm_source=github) |
 
 ## Hiring JavaScript developers?
 
