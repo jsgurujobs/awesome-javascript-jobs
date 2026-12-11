@@ -2,10 +2,15 @@
 
 Remote JavaScript, TypeScript, React and Node.js jobs, updated daily.
 
-Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-10
+Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-11
 
 | Company | Role | Where | Salary | Posted | Link |
 |---|---|---|---|---|---|
+| LawnStarter | Staff Software Engineer, Product | Mexico, Peru, Colombia, Uruguay; Mexico City, Mexico; Bogota, Colombia | USD $85,000–$125,000 annual base | 2026-12-10 | [Apply](https://jsgurujobs.com/jobs/806?utm_source=github) |
+| StackAdapt | Senior Full Stack Engineer | Canada | $170,400 - $234,300 CAD | 2026-12-10 | [Apply](https://jsgurujobs.com/jobs/805?utm_source=github) |
+| Render | Software Engineer, Product (all levels) | United States, Canada | $170K – $295K | 2026-12-10 | [Apply](https://jsgurujobs.com/jobs/804?utm_source=github) |
+| n8n | Staff Platform Engineer, Agentic Engineering | Europe | €159.4K – €175.3K | 2026-12-10 | [Apply](https://jsgurujobs.com/jobs/803?utm_source=github) |
+| Canonical | Web Engineer - JS, TS, Flutter | Worldwide | 48,000 USD to 70,000 USD | 2026-12-10 | [Apply](https://jsgurujobs.com/jobs/802?utm_source=github) |
 | swerl.dev | Frontend Engineer | United States | $100k–$140k per year + equity | 2026-12-09 | [Apply](https://jsgurujobs.com/jobs/801?utm_source=github) |
 | Raya | Senior Backend Engineer, Places | United States | — | 2026-12-09 | [Apply](https://jsgurujobs.com/jobs/800?utm_source=github) |
 | Meister | Senior Product Developer – AI Orchestration (f/m/d) | Europe | — | 2026-12-09 | [Apply](https://jsgurujobs.com/jobs/798?utm_source=github) |
