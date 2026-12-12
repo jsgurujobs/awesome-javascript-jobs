@@ -2,10 +2,11 @@
 
 Remote JavaScript, TypeScript, React and Node.js jobs, updated daily.
 
-Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-11
+Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-12
 
 | Company | Role | Where | Salary | Posted | Link |
 |---|---|---|---|---|---|
+| Replika | Frontend Engineer, Web Funnels | United States | $45,000–75,000 | 2026-12-11 | [Apply](https://jsgurujobs.com/jobs/807?utm_source=github) |
 | LawnStarter | Staff Software Engineer, Product | Mexico, Peru, Colombia, Uruguay; Mexico City, Mexico; Bogota, Colombia | USD $85,000–$125,000 annual base | 2026-12-10 | [Apply](https://jsgurujobs.com/jobs/806?utm_source=github) |
 | StackAdapt | Senior Full Stack Engineer | Canada | $170,400 - $234,300 CAD | 2026-12-10 | [Apply](https://jsgurujobs.com/jobs/805?utm_source=github) |
 | Render | Software Engineer, Product (all levels) | United States, Canada | $170K – $295K | 2026-12-10 | [Apply](https://jsgurujobs.com/jobs/804?utm_source=github) |
