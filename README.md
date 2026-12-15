@@ -2,10 +2,11 @@
 
 Remote JavaScript, TypeScript, React and Node.js jobs, updated daily.
 
-Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-14
+Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-15
 
 | Company | Role | Where | Salary | Posted | Link |
 |---|---|---|---|---|---|
+| Railway | Senior Full-Stack Engineer - Product | United States | $100,000–180,000/year | 2026-12-14 | [Apply](https://jsgurujobs.com/jobs/809?utm_source=github) |
 | Chess.com | Software Engineer, ChessKid | United States | $80,000–150,000 | 2026-12-13 | [Apply](https://jsgurujobs.com/jobs/808?utm_source=github) |
 | Replika | Frontend Engineer, Web Funnels | United States | $45,000–75,000 | 2026-12-11 | [Apply](https://jsgurujobs.com/jobs/807?utm_source=github) |
 | LawnStarter | Staff Software Engineer, Product | Mexico, Peru, Colombia, Uruguay; Mexico City, Mexico; Bogota, Colombia | USD $85,000–$125,000 annual base | 2026-12-10 | [Apply](https://jsgurujobs.com/jobs/806?utm_source=github) |
@@ -63,7 +64,6 @@ Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgur
 | StackAI (by Asana) | Senior Frontend Engineer | Spain | €89K – €127K | 2026-11-15 | [Apply](https://jsgurujobs.com/jobs/744?utm_source=github) |
 | NewtonX | Staff Frontend Engineer | United States | $180k-$240k | 2026-11-15 | [Apply](https://jsgurujobs.com/jobs/743?utm_source=github) |
 | Glass Health | Founding Software Engineer (Full-Stack, Remote) | Remote | $120,000 - $210,000 a year | 2026-11-15 | [Apply](https://jsgurujobs.com/jobs/742?utm_source=github) |
-| Fanatico | Senior Frontend Engineer | Remote (Worldwide) | $150K - $200K | 2026-11-14 | [Apply](https://jsgurujobs.com/jobs/740?utm_source=github) |
 
 ## Hiring JavaScript developers?
 
