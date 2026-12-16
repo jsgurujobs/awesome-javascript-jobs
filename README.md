@@ -2,7 +2,7 @@
 
 Remote JavaScript, TypeScript, React and Node.js jobs, updated daily.
 
-Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-15
+Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-16
 
 | Company | Role | Where | Salary | Posted | Link |
 |---|---|---|---|---|---|
@@ -59,11 +59,6 @@ Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgur
 | Moxie | Staff Product Engineer, Frontend (LATAM) | Remote - Global | $137K – $170K | 2026-11-17 | [Apply](https://jsgurujobs.com/jobs/749?utm_source=github) |
 | Plentific | Senior Frontend Engineer | EU; Berlin Office | — | 2026-11-16 | [Apply](https://jsgurujobs.com/jobs/748?utm_source=github) |
 | Proofline | Senior Frontend Engineer | Germany | — | 2026-11-16 | [Apply](https://jsgurujobs.com/jobs/747?utm_source=github) |
-| Deepslate | Frontend Engineer (m/f/d) | Germany | €50K – €70K | 2026-11-15 | [Apply](https://jsgurujobs.com/jobs/746?utm_source=github) |
-| Lightyear | Software Engineer | United States | $120K – $180K | 2026-11-15 | [Apply](https://jsgurujobs.com/jobs/745?utm_source=github) |
-| StackAI (by Asana) | Senior Frontend Engineer | Spain | €89K – €127K | 2026-11-15 | [Apply](https://jsgurujobs.com/jobs/744?utm_source=github) |
-| NewtonX | Staff Frontend Engineer | United States | $180k-$240k | 2026-11-15 | [Apply](https://jsgurujobs.com/jobs/743?utm_source=github) |
-| Glass Health | Founding Software Engineer (Full-Stack, Remote) | Remote | $120,000 - $210,000 a year | 2026-11-15 | [Apply](https://jsgurujobs.com/jobs/742?utm_source=github) |
 
 ## Hiring JavaScript developers?
 
