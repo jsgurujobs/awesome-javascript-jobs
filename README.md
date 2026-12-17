@@ -2,10 +2,15 @@
 
 Remote JavaScript, TypeScript, React and Node.js jobs, updated daily.
 
-Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-16
+Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-17
 
 | Company | Role | Where | Salary | Posted | Link |
 |---|---|---|---|---|---|
+| Censys | Senior Staff Frontend Design Engineer | United States, Canada | $225,000 USD - $260,000 USD | 2026-12-16 | [Apply](https://jsgurujobs.com/jobs/814?utm_source=github) |
+| ElevenLabs | Full-Stack Engineer (Frontend Leaning) | United Kingdom | $120,000–170,000 | 2026-12-16 | [Apply](https://jsgurujobs.com/jobs/813?utm_source=github) |
+| Coder | Senior Design Engineer | United States, Ireland, Poland, United Kingdom | $171K – $202K | 2026-12-16 | [Apply](https://jsgurujobs.com/jobs/812?utm_source=github) |
+| Constructor | Senior TypeScript Engineer: Customer Data Integrations | United States | $90K+ USD | 2026-12-16 | [Apply](https://jsgurujobs.com/jobs/811?utm_source=github) |
+| Circle | Lead Engineer, Growth | United States | $162K | 2026-12-16 | [Apply](https://jsgurujobs.com/jobs/810?utm_source=github) |
 | Railway | Senior Full-Stack Engineer - Product | United States | $100,000–180,000/year | 2026-12-14 | [Apply](https://jsgurujobs.com/jobs/809?utm_source=github) |
 | Chess.com | Software Engineer, ChessKid | United States | $80,000–150,000 | 2026-12-13 | [Apply](https://jsgurujobs.com/jobs/808?utm_source=github) |
 | Replika | Frontend Engineer, Web Funnels | United States | $45,000–75,000 | 2026-12-11 | [Apply](https://jsgurujobs.com/jobs/807?utm_source=github) |
@@ -57,8 +62,6 @@ Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgur
 | Trading212 | Staff Frontend Engineer | Poland | — | 2026-11-18 | [Apply](https://jsgurujobs.com/jobs/751?utm_source=github) |
 | Amwell | Frontend Engineer | Colombia | — | 2026-11-17 | [Apply](https://jsgurujobs.com/jobs/750?utm_source=github) |
 | Moxie | Staff Product Engineer, Frontend (LATAM) | Remote - Global | $137K – $170K | 2026-11-17 | [Apply](https://jsgurujobs.com/jobs/749?utm_source=github) |
-| Plentific | Senior Frontend Engineer | EU; Berlin Office | — | 2026-11-16 | [Apply](https://jsgurujobs.com/jobs/748?utm_source=github) |
-| Proofline | Senior Frontend Engineer | Germany | — | 2026-11-16 | [Apply](https://jsgurujobs.com/jobs/747?utm_source=github) |
 
 ## Hiring JavaScript developers?
 
