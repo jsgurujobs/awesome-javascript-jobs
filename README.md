@@ -2,10 +2,13 @@
 
 Remote JavaScript, TypeScript, React and Node.js jobs, updated daily.
 
-Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-17
+Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-18
 
 | Company | Role | Where | Salary | Posted | Link |
 |---|---|---|---|---|---|
+| Signifyd | Staff Software Engineer | United States | $190,000 - $225,000 annually | 2026-12-17 | [Apply](https://jsgurujobs.com/jobs/817?utm_source=github) |
+| Shape.Construction | AI Engineer - 4 Day Week + Remote | Portugal, Poland | — | 2026-12-17 | [Apply](https://jsgurujobs.com/jobs/816?utm_source=github) |
+| FlexQ | Contract Full-Stack Engineer (Electron, TypeScript) | Mexico City, Mexico | $45 – $60 per hour | 2026-12-17 | [Apply](https://jsgurujobs.com/jobs/815?utm_source=github) |
 | Censys | Senior Staff Frontend Design Engineer | United States, Canada | $225,000 USD - $260,000 USD | 2026-12-16 | [Apply](https://jsgurujobs.com/jobs/814?utm_source=github) |
 | ElevenLabs | Full-Stack Engineer (Frontend Leaning) | United Kingdom | $120,000–170,000 | 2026-12-16 | [Apply](https://jsgurujobs.com/jobs/813?utm_source=github) |
 | Coder | Senior Design Engineer | United States, Ireland, Poland, United Kingdom | $171K – $202K | 2026-12-16 | [Apply](https://jsgurujobs.com/jobs/812?utm_source=github) |
@@ -58,10 +61,6 @@ Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgur
 | Arbor | Senior Product Engineer | United Kingdom | £70,000-80,000 | 2026-11-20 | [Apply](https://jsgurujobs.com/jobs/756?utm_source=github) |
 | Distru | Senior AI Product Engineer | United States | $160,000 - $250,000 a year | 2026-11-19 | [Apply](https://jsgurujobs.com/jobs/755?utm_source=github) |
 | CSC Generation | Senior Full Stack Engineer (Typescript) | Costa Rica | — | 2026-11-19 | [Apply](https://jsgurujobs.com/jobs/753?utm_source=github) |
-| LangChain | Senior Frontend Engineer, AI Observability & Evals Platform | United States | $180,000-$240,000 USD | 2026-11-18 | [Apply](https://jsgurujobs.com/jobs/752?utm_source=github) |
-| Trading212 | Staff Frontend Engineer | Poland | — | 2026-11-18 | [Apply](https://jsgurujobs.com/jobs/751?utm_source=github) |
-| Amwell | Frontend Engineer | Colombia | — | 2026-11-17 | [Apply](https://jsgurujobs.com/jobs/750?utm_source=github) |
-| Moxie | Staff Product Engineer, Frontend (LATAM) | Remote - Global | $137K – $170K | 2026-11-17 | [Apply](https://jsgurujobs.com/jobs/749?utm_source=github) |
 
 ## Hiring JavaScript developers?
 
