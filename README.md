@@ -2,10 +2,21 @@
 
 Remote JavaScript, TypeScript, React and Node.js jobs, updated daily.
 
-Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-18
+Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-19
 
 | Company | Role | Where | Salary | Posted | Link |
 |---|---|---|---|---|---|
+| Netomi | SDE II Frontend (Contract) | Toronto, Canada | — | 2026-12-18 | [Apply](https://jsgurujobs.com/jobs/831?utm_source=github) |
+| 3 Oaks Gaming | JavaScript Game Developer (Pixi.js) | United Kingdom | — | 2026-12-18 | [Apply](https://jsgurujobs.com/jobs/829?utm_source=github) |
+| Turing | Remote Software Developer | United States | $200/hr | 2026-12-18 | [Apply](https://jsgurujobs.com/jobs/828?utm_source=github) |
+| Searoutes | Product Engineer (Web) | France, Germany, Italy, Poland, Bulgaria, Moldova | — | 2026-12-18 | [Apply](https://jsgurujobs.com/jobs/827?utm_source=github) |
+| Chooch | Frontend Engineer, Product UI | United States | $120,000–$150,000 annually | 2026-12-18 | [Apply](https://jsgurujobs.com/jobs/826?utm_source=github) |
+| Civica | Senior Software Engineer (Frontend) | United Kingdom | — | 2026-12-18 | [Apply](https://jsgurujobs.com/jobs/825?utm_source=github) |
+| CoderPad | Senior Site Reliability Engineer | United States | $160K – $200K | 2026-12-18 | [Apply](https://jsgurujobs.com/jobs/824?utm_source=github) |
+| Yobi | Software Engineer - Platform (Lead) | United States, Canada | $175-$230 | 2026-12-18 | [Apply](https://jsgurujobs.com/jobs/823?utm_source=github) |
+| Rula | Staff Software Engineer - Patient Services | Remote - United States | $192K – $240K | 2026-12-18 | [Apply](https://jsgurujobs.com/jobs/822?utm_source=github) |
+| Clera | Mid-Level Software Engineer | United States | $130,000 to $140,000 annually | 2026-12-18 | [Apply](https://jsgurujobs.com/jobs/820?utm_source=github) |
+| Parabolic Surf | Surf Full Stack Engineer | United States | $200K – $300K | 2026-12-18 | [Apply](https://jsgurujobs.com/jobs/819?utm_source=github) |
 | Signifyd | Staff Software Engineer | United States | $190,000 - $225,000 annually | 2026-12-17 | [Apply](https://jsgurujobs.com/jobs/817?utm_source=github) |
 | Shape.Construction | AI Engineer - 4 Day Week + Remote | Portugal, Poland | — | 2026-12-17 | [Apply](https://jsgurujobs.com/jobs/816?utm_source=github) |
 | FlexQ | Contract Full-Stack Engineer (Electron, TypeScript) | Mexico City, Mexico | $45 – $60 per hour | 2026-12-17 | [Apply](https://jsgurujobs.com/jobs/815?utm_source=github) |
