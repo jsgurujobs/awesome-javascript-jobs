@@ -2,10 +2,11 @@
 
 Remote JavaScript, TypeScript, React and Node.js jobs, updated daily.
 
-Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-19
+Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-20
 
 | Company | Role | Where | Salary | Posted | Link |
 |---|---|---|---|---|---|
+| Wansom AI | Senior Full-Stack Engineer (Next.js / TypeScript) | Nairobi, Kenya | — | 2026-12-19 | [Apply](https://jsgurujobs.com/jobs/832?utm_source=github) |
 | Netomi | SDE II Frontend (Contract) | Toronto, Canada | — | 2026-12-18 | [Apply](https://jsgurujobs.com/jobs/831?utm_source=github) |
 | 3 Oaks Gaming | JavaScript Game Developer (Pixi.js) | United Kingdom | — | 2026-12-18 | [Apply](https://jsgurujobs.com/jobs/829?utm_source=github) |
 | Turing | Remote Software Developer | United States | $200/hr | 2026-12-18 | [Apply](https://jsgurujobs.com/jobs/828?utm_source=github) |
@@ -70,8 +71,6 @@ Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgur
 | SimSpace | Staff Software Engineer | United States | $180,000 - $260,000 | 2026-11-20 | [Apply](https://jsgurujobs.com/jobs/758?utm_source=github) |
 | Fingerprint | Design Engineer | Europe | $103,000 - $180,000 USD | 2026-11-20 | [Apply](https://jsgurujobs.com/jobs/757?utm_source=github) |
 | Arbor | Senior Product Engineer | United Kingdom | £70,000-80,000 | 2026-11-20 | [Apply](https://jsgurujobs.com/jobs/756?utm_source=github) |
-| Distru | Senior AI Product Engineer | United States | $160,000 - $250,000 a year | 2026-11-19 | [Apply](https://jsgurujobs.com/jobs/755?utm_source=github) |
-| CSC Generation | Senior Full Stack Engineer (Typescript) | Costa Rica | — | 2026-11-19 | [Apply](https://jsgurujobs.com/jobs/753?utm_source=github) |
 
 ## Hiring JavaScript developers?
 
