@@ -2,10 +2,15 @@
 
 Remote JavaScript, TypeScript, React and Node.js jobs, updated daily.
 
-Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-20
+Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-21
 
 | Company | Role | Where | Salary | Posted | Link |
 |---|---|---|---|---|---|
+| SentiLink | Senior Software Engineer, Frontend | United States | $180,000/year - $230,000/year | 2026-12-20 | [Apply](https://jsgurujobs.com/jobs/838?utm_source=github) |
+| Headway | Senior Fullstack Software Engineer | United States | $182,750 – $265,000 | 2026-12-20 | [Apply](https://jsgurujobs.com/jobs/837?utm_source=github) |
+| GameChanger | Staff Software Engineer, Ads | GameChanger Remote - US | $193,000 – $210,000 | 2026-12-20 | [Apply](https://jsgurujobs.com/jobs/836?utm_source=github) |
+| Paperpile | Full-Stack Engineer (TypeScript, React) | Austria | €60,000–€90,000 | 2026-12-20 | [Apply](https://jsgurujobs.com/jobs/834?utm_source=github) |
+| Action1 | Full-Stack Developer (Node.js, JavaScript, TypeScript) | Portugal | — | 2026-12-20 | [Apply](https://jsgurujobs.com/jobs/833?utm_source=github) |
 | Wansom AI | Senior Full-Stack Engineer (Next.js / TypeScript) | Nairobi, Kenya | — | 2026-12-19 | [Apply](https://jsgurujobs.com/jobs/832?utm_source=github) |
 | Netomi | SDE II Frontend (Contract) | Toronto, Canada | — | 2026-12-18 | [Apply](https://jsgurujobs.com/jobs/831?utm_source=github) |
 | 3 Oaks Gaming | JavaScript Game Developer (Pixi.js) | United Kingdom | — | 2026-12-18 | [Apply](https://jsgurujobs.com/jobs/829?utm_source=github) |
@@ -61,16 +66,6 @@ Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgur
 | ClickHouse | Sr. Frontend Software Engineer - Growth | Europe, US | $185K – $230K | 2026-11-23 | [Apply](https://jsgurujobs.com/jobs/775?utm_source=github) |
 | NetBox Labs | Senior Frontend Engineer, Foundations | United States, Latam | $165K – $195K | 2026-11-23 | [Apply](https://jsgurujobs.com/jobs/774?utm_source=github) |
 | ServiceNow | Principal Software Engineer | United States, Canada | $221,200 - $387,100 | 2026-11-21 | [Apply](https://jsgurujobs.com/jobs/773?utm_source=github) |
-| HFT Architecture | Frontend Developer | United States | USD 150,000–190,000 a year | 2026-11-20 | [Apply](https://jsgurujobs.com/jobs/772?utm_source=github) |
-| Mistral | Software Engineer, Fullstack (IP & Licensing Platform) | Paris | — | 2026-11-20 | [Apply](https://jsgurujobs.com/jobs/768?utm_source=github) |
-| Sporty | Lead Full-stack Engineer | EMEA | — | 2026-11-20 | [Apply](https://jsgurujobs.com/jobs/763?utm_source=github) |
-| Constructor | Full Stack Engineer: Retail Media | Europe | $80k–$120k USD | 2026-11-20 | [Apply](https://jsgurujobs.com/jobs/762?utm_source=github) |
-| Netlify | Staff Software Engineer (Interfaces) | Remote | $182,000 - $248,000 | 2026-11-20 | [Apply](https://jsgurujobs.com/jobs/761?utm_source=github) |
-| Northbeam | Senior Fullstack Engineer (Python + TypeScript) | United States | $165,000 - $210,000 USD | 2026-11-20 | [Apply](https://jsgurujobs.com/jobs/760?utm_source=github) |
-| Render | Staff Threat Intelligence Engineer | United States | $230K – $320K | 2026-11-20 | [Apply](https://jsgurujobs.com/jobs/759?utm_source=github) |
-| SimSpace | Staff Software Engineer | United States | $180,000 - $260,000 | 2026-11-20 | [Apply](https://jsgurujobs.com/jobs/758?utm_source=github) |
-| Fingerprint | Design Engineer | Europe | $103,000 - $180,000 USD | 2026-11-20 | [Apply](https://jsgurujobs.com/jobs/757?utm_source=github) |
-| Arbor | Senior Product Engineer | United Kingdom | £70,000-80,000 | 2026-11-20 | [Apply](https://jsgurujobs.com/jobs/756?utm_source=github) |
 
 ## Hiring JavaScript developers?
 
