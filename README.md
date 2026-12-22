@@ -2,10 +2,11 @@
 
 Remote JavaScript, TypeScript, React and Node.js jobs, updated daily.
 
-Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-21
+Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-22
 
 | Company | Role | Where | Salary | Posted | Link |
 |---|---|---|---|---|---|
+| Pippin Title | Senior Frontend Engineer (Angular, TypeScript) | United States | $130,000–$200,000/year (estimated) | 2026-12-21 | [Apply](https://jsgurujobs.com/jobs/839?utm_source=github) |
 | SentiLink | Senior Software Engineer, Frontend | United States | $180,000/year - $230,000/year | 2026-12-20 | [Apply](https://jsgurujobs.com/jobs/838?utm_source=github) |
 | Headway | Senior Fullstack Software Engineer | United States | $182,750 – $265,000 | 2026-12-20 | [Apply](https://jsgurujobs.com/jobs/837?utm_source=github) |
 | GameChanger | Staff Software Engineer, Ads | GameChanger Remote - US | $193,000 – $210,000 | 2026-12-20 | [Apply](https://jsgurujobs.com/jobs/836?utm_source=github) |
@@ -65,7 +66,6 @@ Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgur
 | ClickHouse | Sr. Frontend Software Engineer - Growth | Europe, US | $185K – $230K | 2026-11-23 | [Apply](https://jsgurujobs.com/jobs/776?utm_source=github) |
 | ClickHouse | Sr. Frontend Software Engineer - Growth | Europe, US | $185K – $230K | 2026-11-23 | [Apply](https://jsgurujobs.com/jobs/775?utm_source=github) |
 | NetBox Labs | Senior Frontend Engineer, Foundations | United States, Latam | $165K – $195K | 2026-11-23 | [Apply](https://jsgurujobs.com/jobs/774?utm_source=github) |
-| ServiceNow | Principal Software Engineer | United States, Canada | $221,200 - $387,100 | 2026-11-21 | [Apply](https://jsgurujobs.com/jobs/773?utm_source=github) |
 
 ## Hiring JavaScript developers?
 
