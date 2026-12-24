@@ -2,10 +2,11 @@
 
 Remote JavaScript, TypeScript, React and Node.js jobs, updated daily.
 
-Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-23
+Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-24
 
 | Company | Role | Where | Salary | Posted | Link |
 |---|---|---|---|---|---|
+| Tailor | Full-Stack Software Engineer | United States | $120,000 – $160,000 USD / year | 2026-12-23 | [Apply](https://jsgurujobs.com/jobs/840?utm_source=github) |
 | Pippin Title | Senior Frontend Engineer (Angular, TypeScript) | United States | $130,000–$200,000/year (estimated) | 2026-12-21 | [Apply](https://jsgurujobs.com/jobs/839?utm_source=github) |
 | SentiLink | Senior Software Engineer, Frontend | United States | $180,000/year - $230,000/year | 2026-12-20 | [Apply](https://jsgurujobs.com/jobs/838?utm_source=github) |
 | Headway | Senior Fullstack Software Engineer | United States | $182,750 – $265,000 | 2026-12-20 | [Apply](https://jsgurujobs.com/jobs/837?utm_source=github) |
@@ -62,10 +63,6 @@ Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgur
 | Dash0 | Senior Full-Stack Engineer, Growth (React, TypeScript, Go/Java) | Europe | — | 2026-11-28 | [Apply](https://jsgurujobs.com/jobs/780?utm_source=github) |
 | TeamSnap | Senior Frontend Engineer | United States | $150,000 | 2026-11-28 | [Apply](https://jsgurujobs.com/jobs/779?utm_source=github) |
 | Hopsule | Frontend Engineer | Remote (Global) | — | 2026-11-24 | [Apply](https://jsgurujobs.com/jobs/778?utm_source=github) |
-| Affirm | Staff Software Engineer, Frontend (Decisions Orchestration) | United States | $230,000 - $290,000 | 2026-11-23 | [Apply](https://jsgurujobs.com/jobs/777?utm_source=github) |
-| ClickHouse | Sr. Frontend Software Engineer - Growth | Europe, US | $185K – $230K | 2026-11-23 | [Apply](https://jsgurujobs.com/jobs/776?utm_source=github) |
-| ClickHouse | Sr. Frontend Software Engineer - Growth | Europe, US | $185K – $230K | 2026-11-23 | [Apply](https://jsgurujobs.com/jobs/775?utm_source=github) |
-| NetBox Labs | Senior Frontend Engineer, Foundations | United States, Latam | $165K – $195K | 2026-11-23 | [Apply](https://jsgurujobs.com/jobs/774?utm_source=github) |
 
 ## Hiring JavaScript developers?
 
