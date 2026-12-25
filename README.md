@@ -2,7 +2,7 @@
 
 Remote JavaScript, TypeScript, React and Node.js jobs, updated daily.
 
-Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-24
+Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-25
 
 | Company | Role | Where | Salary | Posted | Link |
 |---|---|---|---|---|---|
@@ -62,7 +62,6 @@ Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgur
 | Newsweek | Frontend Software Engineer | United Kingdom | — | 2026-11-28 | [Apply](https://jsgurujobs.com/jobs/781?utm_source=github) |
 | Dash0 | Senior Full-Stack Engineer, Growth (React, TypeScript, Go/Java) | Europe | — | 2026-11-28 | [Apply](https://jsgurujobs.com/jobs/780?utm_source=github) |
 | TeamSnap | Senior Frontend Engineer | United States | $150,000 | 2026-11-28 | [Apply](https://jsgurujobs.com/jobs/779?utm_source=github) |
-| Hopsule | Frontend Engineer | Remote (Global) | — | 2026-11-24 | [Apply](https://jsgurujobs.com/jobs/778?utm_source=github) |
 
 ## Hiring JavaScript developers?
 
