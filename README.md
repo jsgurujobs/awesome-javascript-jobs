@@ -2,10 +2,11 @@
 
 Remote JavaScript, TypeScript, React and Node.js jobs, updated daily.
 
-Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-26
+Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-27
 
 | Company | Role | Where | Salary | Posted | Link |
 |---|---|---|---|---|---|
+| Dinari | Frontend Engineer | San Mateo, United States | $120k – $180k | 2026-12-26 | [Apply](https://jsgurujobs.com/jobs/841?utm_source=github) |
 | Tailor | Full-Stack Software Engineer | United States | $120,000 – $160,000 USD / year | 2026-12-23 | [Apply](https://jsgurujobs.com/jobs/840?utm_source=github) |
 | Pippin Title | Senior Frontend Engineer (Angular, TypeScript) | United States | $130,000–$200,000/year (estimated) | 2026-12-21 | [Apply](https://jsgurujobs.com/jobs/839?utm_source=github) |
 | SentiLink | Senior Software Engineer, Frontend | United States | $180,000/year - $230,000/year | 2026-12-20 | [Apply](https://jsgurujobs.com/jobs/838?utm_source=github) |
