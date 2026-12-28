@@ -2,10 +2,23 @@
 
 Remote JavaScript, TypeScript, React and Node.js jobs, updated daily.
 
-Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-27
+Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-28
 
 | Company | Role | Where | Salary | Posted | Link |
 |---|---|---|---|---|---|
+| CoverGo | Senior Full Stack Engineer, AI Builder | Romania | — | 2026-12-27 | [Apply](https://jsgurujobs.com/jobs/854?utm_source=github) |
+| Caseware | Software Developer II | Colombia | — | 2026-12-27 | [Apply](https://jsgurujobs.com/jobs/853?utm_source=github) |
+| LILT | Senior Full Stack Engineer | United States | $132,800 – $166,000; $125,120 – $156,400 | 2026-12-27 | [Apply](https://jsgurujobs.com/jobs/852?utm_source=github) |
+| Runpod | Software Engineer (Full-Stack) - Mid to Senior Level | United States | $159,500 - $239,500 | 2026-12-27 | [Apply](https://jsgurujobs.com/jobs/851?utm_source=github) |
+| Dave | Senior Software Engineer, Fullstack | United States | $150K – $224K | 2026-12-27 | [Apply](https://jsgurujobs.com/jobs/850?utm_source=github) |
+| Vetcove | Staff Frontend Engineer | United States | $170,000/year - $230,000/year | 2026-12-27 | [Apply](https://jsgurujobs.com/jobs/849?utm_source=github) |
+| Anrok | Software Engineer | United States | $165K – $250K | 2026-12-27 | [Apply](https://jsgurujobs.com/jobs/848?utm_source=github) |
+| Luxury Presence | Staff Product Engineer, Client Marketing - US (Remote) | United States | $220,000 – $250,000 | 2026-12-27 | [Apply](https://jsgurujobs.com/jobs/847?utm_source=github) |
+| Thumbtack | Senior Software Engineer, Design Systems | United States | $210,800.00 - $272,800.00 | 2026-12-27 | [Apply](https://jsgurujobs.com/jobs/846?utm_source=github) |
+| Kooth | Engineer II (Full Stack) | United States | Up to $155,000 annually | 2026-12-27 | [Apply](https://jsgurujobs.com/jobs/845?utm_source=github) |
+| Sysdig | Fullstack Sr. Software Engineer (Runtime Detection and Response) | Italy | €54,000 – €68,000 | 2026-12-27 | [Apply](https://jsgurujobs.com/jobs/844?utm_source=github) |
+| Supabase | API Engineer | Remote, AMER | — | 2026-12-27 | [Apply](https://jsgurujobs.com/jobs/843?utm_source=github) |
+| Mimica | Staff/Lead Backend Engineer (Node.js, multiple teams) | United Kingdom, Brazil, Czech Republic, Netherlands, Poland | — | 2026-12-27 | [Apply](https://jsgurujobs.com/jobs/842?utm_source=github) |
 | Dinari | Frontend Engineer | San Mateo, United States | $120k – $180k | 2026-12-26 | [Apply](https://jsgurujobs.com/jobs/841?utm_source=github) |
 | Tailor | Full-Stack Software Engineer | United States | $120,000 – $160,000 USD / year | 2026-12-23 | [Apply](https://jsgurujobs.com/jobs/840?utm_source=github) |
 | Pippin Title | Senior Frontend Engineer (Angular, TypeScript) | United States | $130,000–$200,000/year (estimated) | 2026-12-21 | [Apply](https://jsgurujobs.com/jobs/839?utm_source=github) |
