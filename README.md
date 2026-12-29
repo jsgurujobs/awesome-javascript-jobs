@@ -2,10 +2,12 @@
 
 Remote JavaScript, TypeScript, React and Node.js jobs, updated daily.
 
-Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-28
+Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-29
 
 | Company | Role | Where | Salary | Posted | Link |
 |---|---|---|---|---|---|
+| XBOW | Software Engineer - Console | Europe | $100K – $350K | 2026-12-28 | [Apply](https://jsgurujobs.com/jobs/856?utm_source=github) |
+| Neuroscale | Founding Software Engineer | United States | $150K – $200K • 1% – 2% • $50K – $75K Bonus | 2026-12-28 | [Apply](https://jsgurujobs.com/jobs/855?utm_source=github) |
 | CoverGo | Senior Full Stack Engineer, AI Builder | Romania | — | 2026-12-27 | [Apply](https://jsgurujobs.com/jobs/854?utm_source=github) |
 | Caseware | Software Developer II | Colombia | — | 2026-12-27 | [Apply](https://jsgurujobs.com/jobs/853?utm_source=github) |
 | LILT | Senior Full Stack Engineer | United States | $132,800 – $166,000; $125,120 – $156,400 | 2026-12-27 | [Apply](https://jsgurujobs.com/jobs/852?utm_source=github) |
@@ -70,12 +72,6 @@ Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgur
 | Fingerprint | TypeScript Engineer, JS Agent | Remote | $130,000 – $180,000 | 2026-12-05 | [Apply](https://jsgurujobs.com/jobs/787?utm_source=github) |
 | onepin | Fullstack TypeScript Developer | Remote (worldwide) | EUR 2,000–2,500 per month | 2026-12-05 | [Apply](https://jsgurujobs.com/jobs/786?utm_source=github) |
 | Cal.com | Full-Stack Engineer | Remote | $132k-$150k + Equity | 2026-11-30 | [Apply](https://jsgurujobs.com/jobs/785?utm_source=github) |
-| LastPass | Senior Frontend Engineer | Hungary | — | 2026-11-28 | [Apply](https://jsgurujobs.com/jobs/784?utm_source=github) |
-| ShareGate | Senior Frontend Developer (React) | Canada | $125 000 to $160 000 | 2026-11-28 | [Apply](https://jsgurujobs.com/jobs/783?utm_source=github) |
-| LumiMeds | Frontend Engineer (Next.js & React, AI-Native) | LATAM | — | 2026-11-28 | [Apply](https://jsgurujobs.com/jobs/782?utm_source=github) |
-| Newsweek | Frontend Software Engineer | United Kingdom | — | 2026-11-28 | [Apply](https://jsgurujobs.com/jobs/781?utm_source=github) |
-| Dash0 | Senior Full-Stack Engineer, Growth (React, TypeScript, Go/Java) | Europe | — | 2026-11-28 | [Apply](https://jsgurujobs.com/jobs/780?utm_source=github) |
-| TeamSnap | Senior Frontend Engineer | United States | $150,000 | 2026-11-28 | [Apply](https://jsgurujobs.com/jobs/779?utm_source=github) |
 
 ## Hiring JavaScript developers?
 
