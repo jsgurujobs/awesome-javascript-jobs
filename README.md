@@ -2,10 +2,13 @@
 
 Remote JavaScript, TypeScript, React and Node.js jobs, updated daily.
 
-Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-29
+Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-30
 
 | Company | Role | Where | Salary | Posted | Link |
 |---|---|---|---|---|---|
+| Sezzle | Senior Software Engineer (Brazil) | Brazil | $5,000 - $9,500 per month (Gross in USD) | 2026-12-29 | [Apply](https://jsgurujobs.com/jobs/859?utm_source=github) |
+| Thanx | Senior Software Developer | Canada | $155,000 - $190,000 | 2026-12-29 | [Apply](https://jsgurujobs.com/jobs/858?utm_source=github) |
+| SecurityScorecard | Distinguished Software Engineer, AI | US, Canada, LATAM | $350,000-$400,000 | 2026-12-29 | [Apply](https://jsgurujobs.com/jobs/857?utm_source=github) |
 | XBOW | Software Engineer - Console | Europe | $100K – $350K | 2026-12-28 | [Apply](https://jsgurujobs.com/jobs/856?utm_source=github) |
 | Neuroscale | Founding Software Engineer | United States | $150K – $200K • 1% – 2% • $50K – $75K Bonus | 2026-12-28 | [Apply](https://jsgurujobs.com/jobs/855?utm_source=github) |
 | CoverGo | Senior Full Stack Engineer, AI Builder | Romania | — | 2026-12-27 | [Apply](https://jsgurujobs.com/jobs/854?utm_source=github) |
@@ -71,7 +74,6 @@ Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgur
 | Honeydew | Sr React Native Mobile Engineer | Remote | — | 2026-12-07 | [Apply](https://jsgurujobs.com/jobs/788?utm_source=github) |
 | Fingerprint | TypeScript Engineer, JS Agent | Remote | $130,000 – $180,000 | 2026-12-05 | [Apply](https://jsgurujobs.com/jobs/787?utm_source=github) |
 | onepin | Fullstack TypeScript Developer | Remote (worldwide) | EUR 2,000–2,500 per month | 2026-12-05 | [Apply](https://jsgurujobs.com/jobs/786?utm_source=github) |
-| Cal.com | Full-Stack Engineer | Remote | $132k-$150k + Equity | 2026-11-30 | [Apply](https://jsgurujobs.com/jobs/785?utm_source=github) |
 
 ## Hiring JavaScript developers?
 
