@@ -2,10 +2,11 @@
 
 Remote JavaScript, TypeScript, React and Node.js jobs, updated daily.
 
-Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-30
+Updated daily from [jsgurujobs.com](https://jsgurujobs.com) · Telegram: [@jsgurujobs](https://t.me/jsgurujobs) · [Weekly email with salaries](https://jsgurujobs.com/newsletter?utm_source=github&utm_campaign=readme) · Last update: 2026-12-31
 
 | Company | Role | Where | Salary | Posted | Link |
 |---|---|---|---|---|---|
+| Rare Candy | Web Engineer | United States | $140,000 - $160,000 | 2026-12-30 | [Apply](https://jsgurujobs.com/jobs/860?utm_source=github) |
 | Sezzle | Senior Software Engineer (Brazil) | Brazil | $5,000 - $9,500 per month (Gross in USD) | 2026-12-29 | [Apply](https://jsgurujobs.com/jobs/859?utm_source=github) |
 | Thanx | Senior Software Developer | Canada | $155,000 - $190,000 | 2026-12-29 | [Apply](https://jsgurujobs.com/jobs/858?utm_source=github) |
 | SecurityScorecard | Distinguished Software Engineer, AI | US, Canada, LATAM | $350,000-$400,000 | 2026-12-29 | [Apply](https://jsgurujobs.com/jobs/857?utm_source=github) |
